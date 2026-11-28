@@ -19,8 +19,20 @@
       {
         "type": "image",
         "order": 100,
-        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-outlook-iCal-generator/assets/demo.png",
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-outlook-iCal-generator/assets/demo_screen1.png",
         "alt": "Prompt for Copilot to generate an iCalendar .ics file from a list of events"
+      }
+      {
+        "type": "image",
+        "order": 200,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-outlook-iCal-generator/assets/demo_screen2.png",
+        "alt": "Prompt results for Copilot to generate an iCalendar .ics file from a list of events"
+      }
+      {
+        "type": "image",
+        "order": 300,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-outlook-iCal-generator/assets/demo_screen3.png",
+        "alt": "Downloading .ics file based on prompt for Copilot to generate an iCalendar .ics file from a list of events"
       }
     ],
     "authors": [
