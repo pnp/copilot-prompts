@@ -3,14 +3,14 @@
     "name": "copilotprompts-prompt-m365-meeting-conflict-analysis",
     "source": "pnp",
     "title": "Meeting conflict analysis in your calendar",
-    "shortDescription": "Prompt to analyze meetings in your calendar for a specified date to identify overlapping or conflicting meetings, and present a clear conflict report.",
+    "shortDescription": "Review work-calendar overlaps for a date or date range and present a conflict report for manual verification, with documented privacy guidance and limitations.",
     "url": "https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-meeting-conflict-analysis",
     "downloadUrl": "https://pnp.github.io/download-partial/?url=https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-meeting-conflict-analysis",
     "longDescription": [
-      "This prompt reviews all meetings for a specified day, detects scheduling conflics, and presents an easy to interpret report with clear visual indicators highlighting any overlapping or conflicts."
+      "This prompt reviews work-calendar meetings for a specified date or date range and presents overlaps with meeting context, organisers and conflict indicators. Use the report for daily or weekly planning, subject to organisational privacy policies and manual verification of calendar coverage and results."
     ],
     "creationDateTime": "2026-10-18",
-    "updateDateTime": "2026-10-18",
+    "updateDateTime": "2026-11-30",
     "products": [
       "Microsoft 365 Copilot"
     ],
@@ -20,7 +20,7 @@
         "type": "image",
         "order": 100,
         "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-meeting-conflict-analysis/assets/demo.png",
-        "alt": "Meeting conflict analysis complete with indicators of conflicting meetings"
+        "alt": "Calendar conflict report showing an overlapping meeting pair and highlighted meeting rows"
       }
     ],
     "authors": [
@@ -32,9 +32,14 @@
     ],
     "references": [
       {
-        "name": "Microsoft Copilot",
-        "description": "Microsoft Copilot",
-        "url": "https://copilot.microsoft.com/"
+        "name": "Microsoft 365 Copilot privacy",
+        "description": "Data access, activity history and organisational compliance controls",
+        "url": "https://learn.microsoft.com/copilot/plan/microsoft-365-copilot-privacy"
+      },
+      {
+        "name": "Scheduled prompts and tasks",
+        "description": "Availability and management of scheduled Copilot reviews",
+        "url": "https://learn.microsoft.com/copilot/manage/scheduled-prompts"
       }
     ]
   }
