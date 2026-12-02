@@ -1,0 +1,53 @@
+[
+  {
+    "name": "copilotprompts-prompt-m365-work-unwrapped-2026",
+    "source": "pnp",
+    "title": "Work Unwrapped 2026",
+    "shortDescription": "Turn your work year into an album-inspired video and LinkedIn carousel grounded in available Work IQ evidence.",
+    "url": "https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-work-unwrapped-2026",
+    "downloadUrl": "https://pnp.github.io/download-partial/?url=https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-work-unwrapped-2026",
+    "longDescription": [
+      "Create a playful 60-75 second vertical year-in-review video and LinkedIn carousel featuring meetings, inbox activity, collaborators, recurring projects, and Copilot habits. The prompt requires evidence-backed metrics, visible labels for partial counts, original artwork, and a companion note with source coverage and counting rules."
+    ],
+    "creationDateTime": "2026-12-02",
+    "updateDateTime": "2026-12-02",
+    "products": [
+      "Microsoft 365 Copilot",
+      "Copilot Cowork"
+    ],
+    "metadata": [],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-work-unwrapped-2026/assets/demo.png",
+        "alt": "Work Unwrapped 2026 carousel cover with neon ribbons and oversized album-inspired lettering"
+      },
+      {
+        "type": "image",
+        "order": 200,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-work-unwrapped-2026/assets/couldve-been-an-email.png",
+        "alt": "Coral Could have been an email joke card demonstrating the fallback when meeting evidence is insufficient"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "aprildunnam",
+        "pictureUrl": "https://github.com/aprildunnam.png",
+        "name": "April Dunnam"
+      }
+    ],
+    "references": [
+      {
+        "name": "Microsoft 365 Copilot",
+        "description": "Microsoft 365 Copilot with access to authorized work data",
+        "url": "https://copilot.microsoft.com/"
+      },
+      {
+        "name": "Copilot Cowork",
+        "description": "Copilot Cowork overview and availability",
+        "url": "https://learn.microsoft.com/en-us/copilot/cowork-overview"
+      }
+    ]
+  }
+]
