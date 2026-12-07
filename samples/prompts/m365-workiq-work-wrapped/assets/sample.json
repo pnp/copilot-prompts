@@ -1,0 +1,71 @@
+[
+  {
+    "name": "copilotprompts-prompt-m365-workiq-work-wrapped",
+    "source": "pnp",
+    "title": "Work Wrapped - your year in review with Work IQ",
+    "shortDescription": "Research your work year month by month with Work IQ and turn it into an interactive, Spotify Wrapped-style 15-card HTML page.",
+    "url": "https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-workiq-work-wrapped",
+    "downloadUrl": "https://pnp.github.io/download-partial/?url=https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-workiq-work-wrapped",
+    "longDescription": [
+      "Microsoft 365 Copilot researches your year month by month across meetings, sent emails, Teams chats and files, then builds a 15-card interactive HTML Work Wrapped: top projects, clients and collaborators, the year by month, chaos week, catchphrase, joke awards, biggest wins, a work persona and a shareable poster. Strict accuracy rules ban guessed numbers. Layout and results vary between runs."
+    ],
+    "creationDateTime": "2026-12-07",
+    "updateDateTime": "2026-12-07",
+    "products": [
+      "Microsoft 365 Copilot",
+      "Copilot Cowork"
+    ],
+    "metadata": [],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-workiq-work-wrapped/assets/poster.png",
+        "alt": "Sample Work Wrapped poster with fictional data showing a persona, highlight counts, top projects, a mini month chart and the biggest win"
+      },
+      {
+        "type": "image",
+        "order": 200,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-workiq-work-wrapped/assets/all-cards.png",
+        "alt": "Overview of all 15 sample Work Wrapped cards in colourful gradients"
+      },
+      {
+        "type": "image",
+        "order": 300,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-workiq-work-wrapped/assets/cover.png",
+        "alt": "Sample Work Wrapped cover card for a fictional consultant named Alex"
+      },
+      {
+        "type": "image",
+        "order": 400,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-workiq-work-wrapped/assets/months.png",
+        "alt": "Sample month-by-month chart with the busiest and quietest months marked"
+      },
+      {
+        "type": "image",
+        "order": 500,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-workiq-work-wrapped/assets/persona.png",
+        "alt": "Sample work persona card showing The Firefighter"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "tvahk",
+        "pictureUrl": "https://github.com/tvahk.png",
+        "name": "Tanel Vahk"
+      }
+    ],
+    "references": [
+      {
+        "name": "Microsoft 365 Copilot",
+        "description": "Microsoft 365 Copilot documentation",
+        "url": "https://learn.microsoft.com/microsoft-365-copilot/"
+      },
+      {
+        "name": "Copilot Cowork",
+        "description": "Copilot Cowork overview and availability",
+        "url": "https://learn.microsoft.com/en-us/copilot/cowork-overview"
+      }
+    ]
+  }
+]
