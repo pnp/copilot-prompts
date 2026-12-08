@@ -1,0 +1,47 @@
+[
+  {
+    "name": "copilotprompts-prompt-m365-one-to-one-prep-pack",
+    "source": "pnp",
+    "title": "1:1 Prep Pack",
+    "shortDescription": "Name a person and get everything you need for your next 1:1 with them, gathered from across Microsoft 365.",
+    "url": "https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-one-to-one-prep-pack",
+    "downloadUrl": "https://pnp.github.io/download-partial/?url=https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-one-to-one-prep-pack",
+    "longDescription": [
+      "Name a colleague, report or manager, and Copilot scans Outlook, Teams, To Do and Planner for everything since your last 1:1. You get what you owe them, what they owe you, recently completed work, topics to raise and a timed agenda."
+    ],
+    "creationDateTime": "2026-12-08",
+    "updateDateTime": "2026-12-08",
+    "products": [
+      "Microsoft 365 Copilot"
+    ],
+    "metadata": [],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-one-to-one-prep-pack/assets/One-To-One-Prep-Pack-1.png",
+        "alt": "Microsoft 365 Copilot creating a 1:1 Prep Pack task from the prompt"
+      },
+      {
+        "type": "image",
+        "order": 101,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-one-to-one-prep-pack/assets/One-To-One-Prep-Pack-2.png",
+        "alt": "A completed 1:1 Prep Pack with snapshot, items owed, topics to raise and a suggested agenda"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "Bezanca84",
+        "pictureUrl": "https://avatars.githubusercontent.com/u/202672762?v=4",
+        "name": "Adam Bezance"
+      }
+    ],
+    "references": [
+      {
+        "name": "Microsoft 365 Copilot",
+        "description": "Microsoft 365 Copilot",
+        "url": "https://www.microsoft.com/microsoft-365/copilot"
+      }
+    ]
+  }
+]
