@@ -1,0 +1,41 @@
+[
+  {
+    "name": "copilotprompts-prompt-m365-productivity-license-hearing-prompt",
+    "source": "pnp",
+    "title": "My Productivity License Renewal Hearing",
+    "shortDescription": "Have Microsoft 365 Copilot stage a satirical hearing where your calendar, inbox, and unfinished documents testify about your work habits before ruling on your Productivity License.",
+    "url": "https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-productivity-license-hearing-prompt",
+    "downloadUrl": "https://pnp.github.io/download-partial/?url=https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-productivity-license-hearing-prompt",
+    "longDescription": [
+      "Ask Microsoft 365 Copilot to put your work habits on trial, as a joke: your calendar, inbox, and unfinished documents testify about meeting volume, inbox traffic, and document churn, with three backhanded compliments, three gentle habit suggestions, and a verdict on your Productivity License. With work grounding, available Work IQ context can personalize the response within your access permissions. Review the result before sharing."
+    ],
+    "creationDateTime": "2026-12-10",
+    "updateDateTime": "2026-12-10",
+    "products": [
+      "Microsoft 365 Copilot"
+    ],
+    "metadata": [],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-productivity-license-hearing-prompt/assets/demo.png",
+        "alt": "Screenshot of Copilot opening a satirical Productivity License renewal hearing, with the calendar called as the first witness"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "OwnOptic",
+        "pictureUrl": "https://github.com/OwnOptic.png",
+        "name": "Elliot Margot"
+      }
+    ],
+    "references": [
+      {
+        "name": "Microsoft 365 Copilot",
+        "description": "Microsoft 365 Copilot",
+        "url": "https://copilot.microsoft.com/"
+      }
+    ]
+  }
+]
