@@ -1,0 +1,46 @@
+[
+  {
+    "name": "copilotprompts-skill-my-community-year-unwrapped",
+    "source": "pnp",
+    "title": "My Community Year Unwrapped Skill for Microsoft 365 Copilot",
+    "shortDescription": "Build a 60-second vertical 'year unwrapped with the community' video and LinkedIn carousel from Microsoft 365 work data.",
+    "url": "https://github.com/pnp/copilot-prompts/tree/main/samples/skills/my-community-year-unwrapped",
+    "downloadUrl": "https://pnp.github.io/download-partial/?url=https://github.com/pnp/copilot-prompts/tree/main/samples/skills/my-community-year-unwrapped",
+    "longDescription": [
+      "This skill builds a 60-second vertical 'year unwrapped with the community' video (1080x1920 MP4) and a matching LinkedIn carousel from the user's Microsoft 365 work data (mail, calendar, Teams, files) for the current calendar year. It also generates a suggested LinkedIn post and a sourced data summary table. Package SKILL.md at the root of a ZIP archive and upload it to a Declarative Agent in Microsoft 365 Copilot Agent Builder. Custom skills are currently available in preview through the Microsoft Frontier Program, with general availability planned soon."
+    ],
+    "creationDateTime": "2026-12-11",
+    "updateDateTime": "2026-12-11",
+    "products": [
+      "Microsoft 365 Copilot"
+    ],
+    "metadata": [],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/skills/my-community-year-unwrapped/assets/demo.png",
+        "alt": "My Community Year Unwrapped skill generating a 60-second vertical video and LinkedIn carousel from Microsoft 365 work data"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "PaoloPia",
+        "pictureUrl": "https://github.com/PaoloPia.png",
+        "name": "Paolo Pialorsi"
+      }
+    ],
+    "references": [
+      {
+        "name": "Microsoft 365 Copilot",
+        "description": "Microsoft 365 Copilot",
+        "url": "https://www.microsoft.com/microsoft-365/copilot"
+      },
+      {
+        "name": "Paolo Pialorsi",
+        "description": "Author profile",
+        "url": "https://www.linkedin.com/in/paolopialorsi/"
+      }
+    ]
+  }
+]
