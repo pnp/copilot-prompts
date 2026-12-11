@@ -1,5 +1,7 @@
 # My Community Year Unwrapped
 
+![Screenshot of the My Community Year Unwrapped skill in use](./assets/demo.png)
+
 This skill creates an end-of-year **community impact recap** from your Microsoft 365 activity.
 It produces a 60-second vertical video, a matching LinkedIn carousel, a suggested LinkedIn post,
 and a sourced summary table.
