@@ -1,0 +1,41 @@
+[
+  {
+    "name": "copilotprompts-prompt-m365-work-week-true-crime-trailer-prompt",
+    "source": "pnp",
+    "title": "My Work Week, the True-Crime Trailer",
+    "shortDescription": "Have Microsoft 365 Copilot write a short true-crime documentary trailer investigating your work week, with witness interviews from your calendar, inbox, and most-edited document.",
+    "url": "https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-work-week-true-crime-trailer-prompt",
+    "downloadUrl": "https://pnp.github.io/download-partial/?url=https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-work-week-true-crime-trailer-prompt",
+    "longDescription": [
+      "Ask Microsoft 365 Copilot to turn your work week into a true-crime documentary trailer: dramatic voiceover, ominous music cues in brackets, short interviews with your calendar, your inbox, and your most-edited document, and a closing title card. With work grounding, available Work IQ context can personalize the response within your access permissions. Review the result before sharing."
+    ],
+    "creationDateTime": "2026-12-10",
+    "updateDateTime": "2026-12-10",
+    "products": [
+      "Microsoft 365 Copilot"
+    ],
+    "metadata": [],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-work-week-true-crime-trailer-prompt/assets/demo.png",
+        "alt": "Screenshot of Copilot finishing a true-crime documentary trailer about the user's work week, ending on the series title card"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "OwnOptic",
+        "pictureUrl": "https://github.com/OwnOptic.png",
+        "name": "Elliot Margot"
+      }
+    ],
+    "references": [
+      {
+        "name": "Microsoft 365 Copilot",
+        "description": "Microsoft 365 Copilot",
+        "url": "https://copilot.microsoft.com/"
+      }
+    ]
+  }
+]
