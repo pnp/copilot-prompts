@@ -1,0 +1,710 @@
+{
+"_about": "Approximate city-centre coordinates (lat, lon) for geocoding pins. Add missing cities to the cities JSON with lat/lon from a public source.",
+"cities": {
+"Seattle": {
+"country": "USA",
+"lat": 47.61,
+"lon": -122.33
+},
+"Redmond": {
+"country": "USA",
+"lat": 47.67,
+"lon": -122.12
+},
+"Bellevue": {
+"country": "USA",
+"lat": 47.61,
+"lon": -122.2
+},
+"San Francisco": {
+"country": "USA",
+"lat": 37.77,
+"lon": -122.42
+},
+"San Jose": {
+"country": "USA",
+"lat": 37.34,
+"lon": -121.89
+},
+"Los Angeles": {
+"country": "USA",
+"lat": 34.05,
+"lon": -118.24
+},
+"San Diego": {
+"country": "USA",
+"lat": 32.72,
+"lon": -117.16
+},
+"Las Vegas": {
+"country": "USA",
+"lat": 36.17,
+"lon": -115.14
+},
+"Orlando": {
+"country": "USA",
+"lat": 28.54,
+"lon": -81.38
+},
+"Miami": {
+"country": "USA",
+"lat": 25.76,
+"lon": -80.19
+},
+"Atlanta": {
+"country": "USA",
+"lat": 33.75,
+"lon": -84.39
+},
+"Chicago": {
+"country": "USA",
+"lat": 41.88,
+"lon": -87.63
+},
+"New York": {
+"country": "USA",
+"lat": 40.71,
+"lon": -74.01
+},
+"Boston": {
+"country": "USA",
+"lat": 42.36,
+"lon": -71.06
+},
+"Washington": {
+"country": "USA",
+"lat": 38.91,
+"lon": -77.04
+},
+"Dallas": {
+"country": "USA",
+"lat": 32.78,
+"lon": -96.8
+},
+"Austin": {
+"country": "USA",
+"lat": 30.27,
+"lon": -97.74
+},
+"Houston": {
+"country": "USA",
+"lat": 29.76,
+"lon": -95.37
+},
+"Denver": {
+"country": "USA",
+"lat": 39.74,
+"lon": -104.99
+},
+"Phoenix": {
+"country": "USA",
+"lat": 33.45,
+"lon": -112.07
+},
+"Minneapolis": {
+"country": "USA",
+"lat": 44.98,
+"lon": -93.27
+},
+"Charlotte": {
+"country": "USA",
+"lat": 35.23,
+"lon": -80.84
+},
+"Toronto": {
+"country": "Canada",
+"lat": 43.65,
+"lon": -79.38
+},
+"Montreal": {
+"country": "Canada",
+"lat": 45.5,
+"lon": -73.57
+},
+"Vancouver": {
+"country": "Canada",
+"lat": 49.28,
+"lon": -123.12
+},
+"Ottawa": {
+"country": "Canada",
+"lat": 45.42,
+"lon": -75.7
+},
+"Mexico City": {
+"country": "Mexico",
+"lat": 19.43,
+"lon": -99.13
+},
+"Sao Paulo": {
+"country": "Brazil",
+"lat": -23.55,
+"lon": -46.63
+},
+"Rio de Janeiro": {
+"country": "Brazil",
+"lat": -22.91,
+"lon": -43.17
+},
+"Buenos Aires": {
+"country": "Argentina",
+"lat": -34.6,
+"lon": -58.38
+},
+"Santiago": {
+"country": "Chile",
+"lat": -33.45,
+"lon": -70.67
+},
+"Bogota": {
+"country": "Colombia",
+"lat": 4.71,
+"lon": -74.07
+},
+"Lima": {
+"country": "Peru",
+"lat": -12.05,
+"lon": -77.04
+},
+"London": {
+"country": "United Kingdom",
+"lat": 51.51,
+"lon": -0.13
+},
+"Reading": {
+"country": "United Kingdom",
+"lat": 51.45,
+"lon": -0.97
+},
+"Manchester": {
+"country": "United Kingdom",
+"lat": 53.48,
+"lon": -2.24
+},
+"Birmingham": {
+"country": "United Kingdom",
+"lat": 52.49,
+"lon": -1.89
+},
+"Edinburgh": {
+"country": "United Kingdom",
+"lat": 55.95,
+"lon": -3.19
+},
+"Dublin": {
+"country": "Ireland",
+"lat": 53.35,
+"lon": -6.26
+},
+"Paris": {
+"country": "France",
+"lat": 48.86,
+"lon": 2.35
+},
+"Lyon": {
+"country": "France",
+"lat": 45.76,
+"lon": 4.84
+},
+"Nice": {
+"country": "France",
+"lat": 43.7,
+"lon": 7.27
+},
+"Brussels": {
+"country": "Belgium",
+"lat": 50.85,
+"lon": 4.35
+},
+"Antwerp": {
+"country": "Belgium",
+"lat": 51.22,
+"lon": 4.4
+},
+"Amsterdam": {
+"country": "Netherlands",
+"lat": 52.37,
+"lon": 4.9
+},
+"Utrecht": {
+"country": "Netherlands",
+"lat": 52.09,
+"lon": 5.12
+},
+"Rotterdam": {
+"country": "Netherlands",
+"lat": 51.92,
+"lon": 4.48
+},
+"Luxembourg": {
+"country": "Luxembourg",
+"lat": 49.61,
+"lon": 6.13
+},
+"Berlin": {
+"country": "Germany",
+"lat": 52.52,
+"lon": 13.4
+},
+"Munich": {
+"country": "Germany",
+"lat": 48.14,
+"lon": 11.58
+},
+"Frankfurt": {
+"country": "Germany",
+"lat": 50.11,
+"lon": 8.68
+},
+"Hamburg": {
+"country": "Germany",
+"lat": 53.55,
+"lon": 9.99
+},
+"Cologne": {
+"country": "Germany",
+"lat": 50.94,
+"lon": 6.96
+},
+"Dusseldorf": {
+"country": "Germany",
+"lat": 51.23,
+"lon": 6.77
+},
+"Stuttgart": {
+"country": "Germany",
+"lat": 48.78,
+"lon": 9.18
+},
+"Zurich": {
+"country": "Switzerland",
+"lat": 47.38,
+"lon": 8.54
+},
+"Geneva": {
+"country": "Switzerland",
+"lat": 46.2,
+"lon": 6.14
+},
+"Bern": {
+"country": "Switzerland",
+"lat": 46.95,
+"lon": 7.45
+},
+"Vienna": {
+"country": "Austria",
+"lat": 48.21,
+"lon": 16.37
+},
+"Prague": {
+"country": "Czechia",
+"lat": 50.08,
+"lon": 14.44
+},
+"Warsaw": {
+"country": "Poland",
+"lat": 52.23,
+"lon": 21.01
+},
+"Krakow": {
+"country": "Poland",
+"lat": 50.06,
+"lon": 19.94
+},
+"Budapest": {
+"country": "Hungary",
+"lat": 47.5,
+"lon": 19.04
+},
+"Bucharest": {
+"country": "Romania",
+"lat": 44.43,
+"lon": 26.1
+},
+"Sofia": {
+"country": "Bulgaria",
+"lat": 42.7,
+"lon": 23.32
+},
+"Belgrade": {
+"country": "Serbia",
+"lat": 44.79,
+"lon": 20.45
+},
+"Zagreb": {
+"country": "Croatia",
+"lat": 45.81,
+"lon": 15.98
+},
+"Ljubljana": {
+"country": "Slovenia",
+"lat": 46.06,
+"lon": 14.51
+},
+"Athens": {
+"country": "Greece",
+"lat": 37.98,
+"lon": 23.73
+},
+"Istanbul": {
+"country": "Turkey",
+"lat": 41.01,
+"lon": 28.98
+},
+"Madrid": {
+"country": "Spain",
+"lat": 40.42,
+"lon": -3.7
+},
+"Barcelona": {
+"country": "Spain",
+"lat": 41.39,
+"lon": 2.17
+},
+"Valencia": {
+"country": "Spain",
+"lat": 39.47,
+"lon": -0.38
+},
+"Seville": {
+"country": "Spain",
+"lat": 37.39,
+"lon": -5.98
+},
+"Lisbon": {
+"country": "Portugal",
+"lat": 38.72,
+"lon": -9.14
+},
+"Porto": {
+"country": "Portugal",
+"lat": 41.15,
+"lon": -8.61
+},
+"Rome": {
+"country": "Italy",
+"lat": 41.9,
+"lon": 12.5
+},
+"Milan": {
+"country": "Italy",
+"lat": 45.46,
+"lon": 9.19
+},
+"Turin": {
+"country": "Italy",
+"lat": 45.07,
+"lon": 7.69
+},
+"Bologna": {
+"country": "Italy",
+"lat": 44.49,
+"lon": 11.34
+},
+"Florence": {
+"country": "Italy",
+"lat": 43.77,
+"lon": 11.26
+},
+"Naples": {
+"country": "Italy",
+"lat": 40.85,
+"lon": 14.27
+},
+"Venice": {
+"country": "Italy",
+"lat": 45.44,
+"lon": 12.32
+},
+"Verona": {
+"country": "Italy",
+"lat": 45.44,
+"lon": 10.99
+},
+"Padua": {
+"country": "Italy",
+"lat": 45.41,
+"lon": 11.88
+},
+"Bergamo": {
+"country": "Italy",
+"lat": 45.7,
+"lon": 9.67
+},
+"Genoa": {
+"country": "Italy",
+"lat": 44.41,
+"lon": 8.93
+},
+"Bari": {
+"country": "Italy",
+"lat": 41.12,
+"lon": 16.87
+},
+"Palermo": {
+"country": "Italy",
+"lat": 38.12,
+"lon": 13.36
+},
+"Catania": {
+"country": "Italy",
+"lat": 37.5,
+"lon": 15.09
+},
+"Cagliari": {
+"country": "Italy",
+"lat": 39.22,
+"lon": 9.12
+},
+"Pisa": {
+"country": "Italy",
+"lat": 43.72,
+"lon": 10.4
+},
+"Trento": {
+"country": "Italy",
+"lat": 46.07,
+"lon": 11.12
+},
+"Copenhagen": {
+"country": "Denmark",
+"lat": 55.68,
+"lon": 12.57
+},
+"Aarhus": {
+"country": "Denmark",
+"lat": 56.16,
+"lon": 10.2
+},
+"Oslo": {
+"country": "Norway",
+"lat": 59.91,
+"lon": 10.75
+},
+"Stockholm": {
+"country": "Sweden",
+"lat": 59.33,
+"lon": 18.07
+},
+"Gothenburg": {
+"country": "Sweden",
+"lat": 57.71,
+"lon": 11.97
+},
+"Helsinki": {
+"country": "Finland",
+"lat": 60.17,
+"lon": 24.94
+},
+"Tallinn": {
+"country": "Estonia",
+"lat": 59.44,
+"lon": 24.75
+},
+"Riga": {
+"country": "Latvia",
+"lat": 56.95,
+"lon": 24.11
+},
+"Vilnius": {
+"country": "Lithuania",
+"lat": 54.69,
+"lon": 25.28
+},
+"Kyiv": {
+"country": "Ukraine",
+"lat": 50.45,
+"lon": 30.52
+},
+"Reykjavik": {
+"country": "Iceland",
+"lat": 64.15,
+"lon": -21.94
+},
+"Dubai": {
+"country": "United Arab Emirates",
+"lat": 25.2,
+"lon": 55.27
+},
+"Abu Dhabi": {
+"country": "United Arab Emirates",
+"lat": 24.45,
+"lon": 54.38
+},
+"Doha": {
+"country": "Qatar",
+"lat": 25.29,
+"lon": 51.53
+},
+"Riyadh": {
+"country": "Saudi Arabia",
+"lat": 24.71,
+"lon": 46.68
+},
+"Tel Aviv": {
+"country": "Israel",
+"lat": 32.09,
+"lon": 34.78
+},
+"Cairo": {
+"country": "Egypt",
+"lat": 30.04,
+"lon": 31.24
+},
+"Casablanca": {
+"country": "Morocco",
+"lat": 33.57,
+"lon": -7.59
+},
+"Lagos": {
+"country": "Nigeria",
+"lat": 6.52,
+"lon": 3.38
+},
+"Nairobi": {
+"country": "Kenya",
+"lat": -1.29,
+"lon": 36.82
+},
+"Johannesburg": {
+"country": "South Africa",
+"lat": -26.2,
+"lon": 28.05
+},
+"Cape Town": {
+"country": "South Africa",
+"lat": -33.92,
+"lon": 18.42
+},
+"Mumbai": {
+"country": "India",
+"lat": 19.08,
+"lon": 72.88
+},
+"Bengaluru": {
+"country": "India",
+"lat": 12.97,
+"lon": 77.59
+},
+"Hyderabad": {
+"country": "India",
+"lat": 17.39,
+"lon": 78.49
+},
+"New Delhi": {
+"country": "India",
+"lat": 28.61,
+"lon": 77.21
+},
+"Pune": {
+"country": "India",
+"lat": 18.52,
+"lon": 73.86
+},
+"Chennai": {
+"country": "India",
+"lat": 13.08,
+"lon": 80.27
+},
+"Singapore": {
+"country": "Singapore",
+"lat": 1.35,
+"lon": 103.82
+},
+"Kuala Lumpur": {
+"country": "Malaysia",
+"lat": 3.14,
+"lon": 101.69
+},
+"Bangkok": {
+"country": "Thailand",
+"lat": 13.76,
+"lon": 100.5
+},
+"Jakarta": {
+"country": "Indonesia",
+"lat": -6.21,
+"lon": 106.85
+},
+"Manila": {
+"country": "Philippines",
+"lat": 14.6,
+"lon": 120.98
+},
+"Ho Chi Minh City": {
+"country": "Vietnam",
+"lat": 10.82,
+"lon": 106.63
+},
+"Hong Kong": {
+"country": "Hong Kong SAR",
+"lat": 22.32,
+"lon": 114.17
+},
+"Shanghai": {
+"country": "China",
+"lat": 31.23,
+"lon": 121.47
+},
+"Beijing": {
+"country": "China",
+"lat": 39.9,
+"lon": 116.41
+},
+"Taipei": {
+"country": "Taiwan",
+"lat": 25.03,
+"lon": 121.57
+},
+"Seoul": {
+"country": "South Korea",
+"lat": 37.57,
+"lon": 126.98
+},
+"Tokyo": {
+"country": "Japan",
+"lat": 35.68,
+"lon": 139.69
+},
+"Osaka": {
+"country": "Japan",
+"lat": 34.69,
+"lon": 135.5
+},
+"Sydney": {
+"country": "Australia",
+"lat": -33.87,
+"lon": 151.21
+},
+"Melbourne": {
+"country": "Australia",
+"lat": -37.81,
+"lon": 144.96
+},
+"Brisbane": {
+"country": "Australia",
+"lat": -27.47,
+"lon": 153.03
+},
+"Perth": {
+"country": "Australia",
+"lat": -31.95,
+"lon": 115.86
+},
+"Canberra": {
+"country": "Australia",
+"lat": -35.28,
+"lon": 149.13
+},
+"Auckland": {
+"country": "New Zealand",
+"lat": -36.85,
+"lon": 174.76
+},
+"Wellington": {
+"country": "New Zealand",
+"lat": -41.29,
+"lon": 174.78
+}
+}
+}

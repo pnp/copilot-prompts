@@ -1,0 +1,748 @@
+{
+"_about": "IATA airport code -> served city/country (names match city_coords.json); 'also_serves' lists nearby cities used for matching to community activities. Add missing airports to the bookings data as to_city/to_country.",
+"airports": {
+"SEA": {
+"city": "Seattle",
+"country": "USA",
+"also_serves": [
+"Redmond",
+"Bellevue"
+]
+},
+"SFO": {
+"city": "San Francisco",
+"country": "USA",
+"also_serves": [
+"San Jose"
+]
+},
+"SJC": {
+"city": "San Jose",
+"country": "USA",
+"also_serves": []
+},
+"LAX": {
+"city": "Los Angeles",
+"country": "USA",
+"also_serves": []
+},
+"SAN": {
+"city": "San Diego",
+"country": "USA",
+"also_serves": []
+},
+"LAS": {
+"city": "Las Vegas",
+"country": "USA",
+"also_serves": []
+},
+"MCO": {
+"city": "Orlando",
+"country": "USA",
+"also_serves": []
+},
+"MIA": {
+"city": "Miami",
+"country": "USA",
+"also_serves": []
+},
+"ATL": {
+"city": "Atlanta",
+"country": "USA",
+"also_serves": []
+},
+"ORD": {
+"city": "Chicago",
+"country": "USA",
+"also_serves": []
+},
+"MDW": {
+"city": "Chicago",
+"country": "USA",
+"also_serves": []
+},
+"JFK": {
+"city": "New York",
+"country": "USA",
+"also_serves": []
+},
+"EWR": {
+"city": "New York",
+"country": "USA",
+"also_serves": []
+},
+"LGA": {
+"city": "New York",
+"country": "USA",
+"also_serves": []
+},
+"BOS": {
+"city": "Boston",
+"country": "USA",
+"also_serves": []
+},
+"IAD": {
+"city": "Washington",
+"country": "USA",
+"also_serves": []
+},
+"DCA": {
+"city": "Washington",
+"country": "USA",
+"also_serves": []
+},
+"DFW": {
+"city": "Dallas",
+"country": "USA",
+"also_serves": []
+},
+"AUS": {
+"city": "Austin",
+"country": "USA",
+"also_serves": []
+},
+"IAH": {
+"city": "Houston",
+"country": "USA",
+"also_serves": []
+},
+"DEN": {
+"city": "Denver",
+"country": "USA",
+"also_serves": []
+},
+"PHX": {
+"city": "Phoenix",
+"country": "USA",
+"also_serves": []
+},
+"MSP": {
+"city": "Minneapolis",
+"country": "USA",
+"also_serves": []
+},
+"CLT": {
+"city": "Charlotte",
+"country": "USA",
+"also_serves": []
+},
+"YYZ": {
+"city": "Toronto",
+"country": "Canada",
+"also_serves": []
+},
+"YUL": {
+"city": "Montreal",
+"country": "Canada",
+"also_serves": []
+},
+"YVR": {
+"city": "Vancouver",
+"country": "Canada",
+"also_serves": []
+},
+"YOW": {
+"city": "Ottawa",
+"country": "Canada",
+"also_serves": []
+},
+"MEX": {
+"city": "Mexico City",
+"country": "Mexico",
+"also_serves": []
+},
+"GRU": {
+"city": "Sao Paulo",
+"country": "Brazil",
+"also_serves": []
+},
+"GIG": {
+"city": "Rio de Janeiro",
+"country": "Brazil",
+"also_serves": []
+},
+"EZE": {
+"city": "Buenos Aires",
+"country": "Argentina",
+"also_serves": []
+},
+"SCL": {
+"city": "Santiago",
+"country": "Chile",
+"also_serves": []
+},
+"BOG": {
+"city": "Bogota",
+"country": "Colombia",
+"also_serves": []
+},
+"LIM": {
+"city": "Lima",
+"country": "Peru",
+"also_serves": []
+},
+"LHR": {
+"city": "London",
+"country": "United Kingdom",
+"also_serves": [
+"Reading"
+]
+},
+"LGW": {
+"city": "London",
+"country": "United Kingdom",
+"also_serves": []
+},
+"LCY": {
+"city": "London",
+"country": "United Kingdom",
+"also_serves": []
+},
+"STN": {
+"city": "London",
+"country": "United Kingdom",
+"also_serves": []
+},
+"LTN": {
+"city": "London",
+"country": "United Kingdom",
+"also_serves": []
+},
+"MAN": {
+"city": "Manchester",
+"country": "United Kingdom",
+"also_serves": []
+},
+"BHX": {
+"city": "Birmingham",
+"country": "United Kingdom",
+"also_serves": []
+},
+"EDI": {
+"city": "Edinburgh",
+"country": "United Kingdom",
+"also_serves": []
+},
+"DUB": {
+"city": "Dublin",
+"country": "Ireland",
+"also_serves": []
+},
+"CDG": {
+"city": "Paris",
+"country": "France",
+"also_serves": []
+},
+"ORY": {
+"city": "Paris",
+"country": "France",
+"also_serves": []
+},
+"LYS": {
+"city": "Lyon",
+"country": "France",
+"also_serves": []
+},
+"NCE": {
+"city": "Nice",
+"country": "France",
+"also_serves": []
+},
+"BRU": {
+"city": "Brussels",
+"country": "Belgium",
+"also_serves": [
+"Antwerp"
+]
+},
+"AMS": {
+"city": "Amsterdam",
+"country": "Netherlands",
+"also_serves": [
+"Utrecht",
+"Rotterdam"
+]
+},
+"LUX": {
+"city": "Luxembourg",
+"country": "Luxembourg",
+"also_serves": []
+},
+"BER": {
+"city": "Berlin",
+"country": "Germany",
+"also_serves": []
+},
+"MUC": {
+"city": "Munich",
+"country": "Germany",
+"also_serves": []
+},
+"FRA": {
+"city": "Frankfurt",
+"country": "Germany",
+"also_serves": []
+},
+"HAM": {
+"city": "Hamburg",
+"country": "Germany",
+"also_serves": []
+},
+"CGN": {
+"city": "Cologne",
+"country": "Germany",
+"also_serves": []
+},
+"DUS": {
+"city": "Dusseldorf",
+"country": "Germany",
+"also_serves": []
+},
+"STR": {
+"city": "Stuttgart",
+"country": "Germany",
+"also_serves": []
+},
+"ZRH": {
+"city": "Zurich",
+"country": "Switzerland",
+"also_serves": []
+},
+"GVA": {
+"city": "Geneva",
+"country": "Switzerland",
+"also_serves": []
+},
+"BRN": {
+"city": "Bern",
+"country": "Switzerland",
+"also_serves": []
+},
+"VIE": {
+"city": "Vienna",
+"country": "Austria",
+"also_serves": []
+},
+"PRG": {
+"city": "Prague",
+"country": "Czechia",
+"also_serves": []
+},
+"WAW": {
+"city": "Warsaw",
+"country": "Poland",
+"also_serves": []
+},
+"KRK": {
+"city": "Krakow",
+"country": "Poland",
+"also_serves": []
+},
+"BUD": {
+"city": "Budapest",
+"country": "Hungary",
+"also_serves": []
+},
+"OTP": {
+"city": "Bucharest",
+"country": "Romania",
+"also_serves": []
+},
+"SOF": {
+"city": "Sofia",
+"country": "Bulgaria",
+"also_serves": []
+},
+"BEG": {
+"city": "Belgrade",
+"country": "Serbia",
+"also_serves": []
+},
+"ZAG": {
+"city": "Zagreb",
+"country": "Croatia",
+"also_serves": []
+},
+"LJU": {
+"city": "Ljubljana",
+"country": "Slovenia",
+"also_serves": []
+},
+"ATH": {
+"city": "Athens",
+"country": "Greece",
+"also_serves": []
+},
+"IST": {
+"city": "Istanbul",
+"country": "Turkey",
+"also_serves": []
+},
+"SAW": {
+"city": "Istanbul",
+"country": "Turkey",
+"also_serves": []
+},
+"MAD": {
+"city": "Madrid",
+"country": "Spain",
+"also_serves": []
+},
+"BCN": {
+"city": "Barcelona",
+"country": "Spain",
+"also_serves": []
+},
+"VLC": {
+"city": "Valencia",
+"country": "Spain",
+"also_serves": []
+},
+"SVQ": {
+"city": "Seville",
+"country": "Spain",
+"also_serves": []
+},
+"LIS": {
+"city": "Lisbon",
+"country": "Portugal",
+"also_serves": []
+},
+"OPO": {
+"city": "Porto",
+"country": "Portugal",
+"also_serves": []
+},
+"FCO": {
+"city": "Rome",
+"country": "Italy",
+"also_serves": []
+},
+"CIA": {
+"city": "Rome",
+"country": "Italy",
+"also_serves": []
+},
+"MXP": {
+"city": "Milan",
+"country": "Italy",
+"also_serves": []
+},
+"LIN": {
+"city": "Milan",
+"country": "Italy",
+"also_serves": []
+},
+"BGY": {
+"city": "Bergamo",
+"country": "Italy",
+"also_serves": [
+"Milan"
+]
+},
+"TRN": {
+"city": "Turin",
+"country": "Italy",
+"also_serves": []
+},
+"BLQ": {
+"city": "Bologna",
+"country": "Italy",
+"also_serves": []
+},
+"FLR": {
+"city": "Florence",
+"country": "Italy",
+"also_serves": []
+},
+"NAP": {
+"city": "Naples",
+"country": "Italy",
+"also_serves": []
+},
+"VCE": {
+"city": "Venice",
+"country": "Italy",
+"also_serves": [
+"Padua"
+]
+},
+"VRN": {
+"city": "Verona",
+"country": "Italy",
+"also_serves": []
+},
+"GOA": {
+"city": "Genoa",
+"country": "Italy",
+"also_serves": []
+},
+"BRI": {
+"city": "Bari",
+"country": "Italy",
+"also_serves": []
+},
+"PMO": {
+"city": "Palermo",
+"country": "Italy",
+"also_serves": []
+},
+"CTA": {
+"city": "Catania",
+"country": "Italy",
+"also_serves": []
+},
+"CAG": {
+"city": "Cagliari",
+"country": "Italy",
+"also_serves": []
+},
+"PSA": {
+"city": "Pisa",
+"country": "Italy",
+"also_serves": [
+"Florence"
+]
+},
+"CPH": {
+"city": "Copenhagen",
+"country": "Denmark",
+"also_serves": []
+},
+"AAR": {
+"city": "Aarhus",
+"country": "Denmark",
+"also_serves": []
+},
+"OSL": {
+"city": "Oslo",
+"country": "Norway",
+"also_serves": []
+},
+"ARN": {
+"city": "Stockholm",
+"country": "Sweden",
+"also_serves": []
+},
+"GOT": {
+"city": "Gothenburg",
+"country": "Sweden",
+"also_serves": []
+},
+"HEL": {
+"city": "Helsinki",
+"country": "Finland",
+"also_serves": []
+},
+"TLL": {
+"city": "Tallinn",
+"country": "Estonia",
+"also_serves": []
+},
+"RIX": {
+"city": "Riga",
+"country": "Latvia",
+"also_serves": []
+},
+"VNO": {
+"city": "Vilnius",
+"country": "Lithuania",
+"also_serves": []
+},
+"KEF": {
+"city": "Reykjavik",
+"country": "Iceland",
+"also_serves": []
+},
+"DXB": {
+"city": "Dubai",
+"country": "United Arab Emirates",
+"also_serves": []
+},
+"AUH": {
+"city": "Abu Dhabi",
+"country": "United Arab Emirates",
+"also_serves": []
+},
+"DOH": {
+"city": "Doha",
+"country": "Qatar",
+"also_serves": []
+},
+"RUH": {
+"city": "Riyadh",
+"country": "Saudi Arabia",
+"also_serves": []
+},
+"TLV": {
+"city": "Tel Aviv",
+"country": "Israel",
+"also_serves": []
+},
+"CAI": {
+"city": "Cairo",
+"country": "Egypt",
+"also_serves": []
+},
+"CMN": {
+"city": "Casablanca",
+"country": "Morocco",
+"also_serves": []
+},
+"LOS": {
+"city": "Lagos",
+"country": "Nigeria",
+"also_serves": []
+},
+"NBO": {
+"city": "Nairobi",
+"country": "Kenya",
+"also_serves": []
+},
+"JNB": {
+"city": "Johannesburg",
+"country": "South Africa",
+"also_serves": []
+},
+"CPT": {
+"city": "Cape Town",
+"country": "South Africa",
+"also_serves": []
+},
+"BOM": {
+"city": "Mumbai",
+"country": "India",
+"also_serves": []
+},
+"BLR": {
+"city": "Bengaluru",
+"country": "India",
+"also_serves": []
+},
+"HYD": {
+"city": "Hyderabad",
+"country": "India",
+"also_serves": []
+},
+"DEL": {
+"city": "New Delhi",
+"country": "India",
+"also_serves": []
+},
+"PNQ": {
+"city": "Pune",
+"country": "India",
+"also_serves": []
+},
+"MAA": {
+"city": "Chennai",
+"country": "India",
+"also_serves": []
+},
+"SIN": {
+"city": "Singapore",
+"country": "Singapore",
+"also_serves": []
+},
+"KUL": {
+"city": "Kuala Lumpur",
+"country": "Malaysia",
+"also_serves": []
+},
+"BKK": {
+"city": "Bangkok",
+"country": "Thailand",
+"also_serves": []
+},
+"CGK": {
+"city": "Jakarta",
+"country": "Indonesia",
+"also_serves": []
+},
+"MNL": {
+"city": "Manila",
+"country": "Philippines",
+"also_serves": []
+},
+"SGN": {
+"city": "Ho Chi Minh City",
+"country": "Vietnam",
+"also_serves": []
+},
+"HKG": {
+"city": "Hong Kong",
+"country": "Hong Kong SAR",
+"also_serves": []
+},
+"PVG": {
+"city": "Shanghai",
+"country": "China",
+"also_serves": []
+},
+"PEK": {
+"city": "Beijing",
+"country": "China",
+"also_serves": []
+},
+"TPE": {
+"city": "Taipei",
+"country": "Taiwan",
+"also_serves": []
+},
+"ICN": {
+"city": "Seoul",
+"country": "South Korea",
+"also_serves": []
+},
+"NRT": {
+"city": "Tokyo",
+"country": "Japan",
+"also_serves": []
+},
+"HND": {
+"city": "Tokyo",
+"country": "Japan",
+"also_serves": []
+},
+"KIX": {
+"city": "Osaka",
+"country": "Japan",
+"also_serves": []
+},
+"SYD": {
+"city": "Sydney",
+"country": "Australia",
+"also_serves": []
+},
+"MEL": {
+"city": "Melbourne",
+"country": "Australia",
+"also_serves": []
+},
+"BNE": {
+"city": "Brisbane",
+"country": "Australia",
+"also_serves": []
+},
+"PER": {
+"city": "Perth",
+"country": "Australia",
+"also_serves": []
+},
+"CBR": {
+"city": "Canberra",
+"country": "Australia",
+"also_serves": []
+},
+"AKL": {
+"city": "Auckland",
+"country": "New Zealand",
+"also_serves": []
+},
+"WLG": {
+"city": "Wellington",
+"country": "New Zealand",
+"also_serves": []
+}
+}
+}
