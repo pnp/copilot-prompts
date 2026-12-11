@@ -16,7 +16,7 @@ Copilot, Microsoft Copilot, and GitHub Copilot.
 <!-- SAMPLE-COUNTS:START -->
 | 🗂️ Prompt Samples | 🤖 Agent Instructions | 🛠️ Skills |
 |:---:|:---:|:---:|
-| **123** | **31** | **14** |
+| **123** | **31** | **15** |
 <!-- SAMPLE-COUNTS:END -->
 
 ## Find and use a sample
