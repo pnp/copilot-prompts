@@ -1,0 +1,46 @@
+[
+  {
+    "name": "copilotprompts-prompt-m365-snark-meeting-proxy-prompt",
+    "source": "pnp",
+    "title": "SNARK v1.3 Executive Meeting Proxy",
+    "shortDescription": "Turn a meeting transcript into a private executive proxy report that scores attendance value and names owners.",
+    "url": "https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-snark-meeting-proxy-prompt",
+    "downloadUrl": "https://pnp.github.io/download-partial/?url=https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-snark-meeting-proxy-prompt",
+    "longDescription": [
+      "This prompt reviews a meeting transcript as a private executive proxy. It scores whether you should attend again, whether the meeting should have been email, and who owns each topic, using a direct, slightly dry tone meant for internal decisions rather than shared minutes."
+    ],
+    "creationDateTime": "2026-12-15",
+    "updateDateTime": "2026-12-15",
+    "products": [
+      "Microsoft 365 Copilot"
+    ],
+    "metadata": [],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-snark-meeting-proxy-prompt/assets/demo.png",
+        "alt": "Synthetic SNARK v1.3 meeting proxy report with color-coded attendance fields and a Who Owns the Ball table"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "CRMinarian",
+        "pictureUrl": "https://github.com/CRMinarian.png",
+        "name": "Pierre Hulsebus"
+      }
+    ],
+    "references": [
+      {
+        "name": "Microsoft 365 Copilot",
+        "description": "Microsoft 365 Copilot",
+        "url": "https://copilot.microsoft.com/"
+      },
+      {
+        "name": "Microsoft 365 Copilot privacy",
+        "description": "Data access, activity history, and organizational compliance controls",
+        "url": "https://learn.microsoft.com/copilot/plan/microsoft-365-copilot-privacy"
+      }
+    ]
+  }
+]
