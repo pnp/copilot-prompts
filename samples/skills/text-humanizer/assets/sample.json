@@ -1,0 +1,64 @@
+[
+  {
+    "name": "copilotprompts-skill-text-humanizer",
+    "source": "pnp",
+    "title": "Text Humanizer for Microsoft 365 Copilot",
+    "shortDescription": "Edit French or English prose for clarity and natural voice while preserving the writer's meaning.",
+    "url": "https://github.com/pnp/copilot-prompts/tree/main/samples/skills/text-humanizer",
+    "downloadUrl": "https://pnp.github.io/download-partial/?url=https://github.com/pnp/copilot-prompts/tree/main/samples/skills/text-humanizer",
+    "longDescription": [
+      "A bilingual editing skill for human-written or AI-generated prose in Microsoft 365 Copilot. It supports light edits, full rewrites, review-only feedback, comparisons, subjective style scores, and voice matching while preserving the writer's meaning. Upload a ZIP containing SKILL.md and the complete references folder to Copilot Chat."
+    ],
+    "creationDateTime": "2026-12-17",
+    "updateDateTime": "2026-12-17",
+    "products": [
+      "Microsoft 365 Copilot"
+    ],
+    "metadata": [],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/skills/text-humanizer/assets/demo.png",
+        "alt": "Text Humanizer comparing style scores in Microsoft 365 Copilot Chat"
+      },
+      {
+        "type": "image",
+        "order": 200,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/skills/text-humanizer/assets/admin-center.png",
+        "alt": "Text Humanizer plugin and skill in Microsoft 365 Admin Center"
+      },
+      {
+        "type": "image",
+        "order": 300,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/skills/text-humanizer/assets/sharepoint-enterprise-skills.png",
+        "alt": "Text Humanizer listed under Enterprise skills in Copilot in SharePoint"
+      },
+      {
+        "type": "image",
+        "order": 400,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/skills/text-humanizer/assets/sharepoint-page-example.png",
+        "alt": "SharePoint page text and a suggested revision in the Copilot panel"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "Laul0",
+        "pictureUrl": "https://github.com/Laul0.png",
+        "name": "Laurent Sittler"
+      }
+    ],
+    "references": [
+      {
+        "name": "Build skills for Microsoft 365 Copilot Chat",
+        "description": "Microsoft documentation for creating and uploading Copilot Chat skills",
+        "url": "https://learn.microsoft.com/microsoft-365/copilot/extensibility/build-copilot-chat-skills"
+      },
+      {
+        "name": "Humanizer",
+        "description": "Inspiration for bilingual editorial diagnostics",
+        "url": "https://github.com/blader/humanizer"
+      }
+    ]
+  }
+]

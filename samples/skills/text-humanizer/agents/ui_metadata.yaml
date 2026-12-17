@@ -1,0 +1,3 @@
+interface:
+  display_name: "Text Humanizer"
+  short_description: "Review and naturally rewrite human-written or AI-generated text in French or English."
