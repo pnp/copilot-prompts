@@ -1,0 +1,37 @@
+[
+  {
+    "name": "copilotprompts-prompt-m365-copilot-add-hr-holidays-to-outlook-calendar",
+    "source": "pnp",
+    "title": "📅 Automatically add HR holidays to Outlook calendar using Microsoft 365 Copilot",
+    "shortDescription": "Use Microsoft 365 Copilot to extract holidays from HR-provided PDF documents and automatically add them to your Outlook calendar.",
+    "url": "https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-copilot-add-hr-holidays-to-outlook-calendar",
+    "downloadUrl": "https://pnp.github.io/download-partial/?url=https://github.com/pnp/copilot-prompts/tree/main/samples/prompts/m365-copilot-add-hr-holidays-to-outlook-calendar",
+    "longDescription": [
+      "Organizations typically share annual holiday calendars through PDF documents. This Microsoft 365 Copilot prompt simplifies the process of adding these holidays to your Outlook calendar.",
+      "Copilot extracts holidays from HR-provided PDF documents, filters them based on the employee's work location, checks for duplicate entries, and presents a summary for user confirmation.",
+      "After confirmation, Copilot creates all-day calendar events with Out of Office availability, subject to supported calendar actions and permissions. This reduces manual effort and improves productivity, calendar management, and holiday planning."
+    ],
+    "creationDateTime": "2026-12-23",
+    "updateDateTime": "2026-12-23",
+    "products": [
+      "Microsoft 365 Copilot"
+    ],
+    "metadata": [],
+    "thumbnails": [
+      {
+        "type": "image",
+        "order": 100,
+        "url": "https://github.com/pnp/copilot-prompts/raw/main/samples/prompts/m365-copilot-add-hr-holidays-to-outlook-calendar/assets/demo.png",
+        "alt": "Automatically add HR holidays to Outlook calendar using Microsoft 365 Copilot preview"
+      }
+    ],
+    "authors": [
+      {
+        "gitHubAccount": "nanddeepn",
+        "pictureUrl": "https://github.com/nanddeepn.png",
+        "name": "Nanddeep Nachan"
+      }
+    ],
+    "references": []
+  }
+]
